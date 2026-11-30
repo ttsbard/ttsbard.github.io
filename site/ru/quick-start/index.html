@@ -39,6 +39,7 @@
         <h2 id="install">1. Установите TTSBard</h2>
         <p>Откройте последний релиз, скачайте в разделе <strong>Assets</strong> установщик для Windows x64 (файл с окончанием <code>_x64-setup.exe</code>), запустите его и откройте TTSBard.</p>
         <div class="actions"><a class="button primary" href="https://github.com/ttsbard/TTSBard/releases/latest">Скачать для Windows</a></div>
+        <p>В дальнейшем проверяйте новые версии в <strong>Настройки → Общие → Обновления</strong>. Если TTSBard установлен через этот установщик и для релиза доступно подписанное обновление, его можно установить прямо из приложения. Проверки при запуске и во время работы настраиваются отдельно.</p>
       </section>
       <section class="section section-copy" aria-labelledby="audio">
         <h2 id="audio">2. Выберите и проверьте аудиовыход</h2>
@@ -48,6 +49,11 @@
           <summary>Передача речи в Discord, OBS или игру</summary>
           <p>Если виртуального кабеля ещё нет, скачайте <a href="https://vb-audio.com/Cable/">VB-CABLE с сайта VB-Audio</a>, распакуйте архив, запустите установщик от имени администратора и перезагрузите Windows.</p>
           <p>В <strong>Аудио → Устройства → Виртуальный микрофон</strong> включите выход и выберите <strong>CABLE Input</strong>. В принимающей программе выберите <strong>CABLE Output</strong> как микрофон. Нажмите ▶ рядом с виртуальным микрофоном в TTSBard и убедитесь, что индикатор в принимающей программе реагирует.</p>
+        </details>
+        <details>
+          <summary>Речь и саундпад на другом ПК по VBAN</summary>
+          <p>На принимающем ПК запустите VBAN Receptor или Voicemeeter. В TTSBard откройте <strong>Аудио → VBAN</strong>, укажите IP принимающего ПК, одинаковый на обеих сторонах UDP-порт и имя потока. Нажмите <strong>«Тест»</strong> и настройте приёмник на этот поток. Убедившись, что звук приходит, сохраните параметры и включите вывод VBAN.</p>
+          <p>VBAN передаёт речь и звуки саундпада по локальной сети. Его можно использовать вместе с локальными выходами или отдельно. <a href="https://github.com/ttsbard/TTSBard/blob/master/docs/ru/user/vban.md">Пошаговая настройка приёмника и передачи в OBS/Discord</a>.</p>
         </details>
       </section>
       <section class="section section-copy" aria-labelledby="voice">
@@ -75,6 +81,7 @@
       <section class="section section-copy" aria-labelledby="next">
         <h2 id="next">Что попробовать дальше</h2>
         <ul>
+          <li><strong>Управление аудиовыходами.</strong> В <strong>Настройки → Общие → Состояние аудиовыходов</strong> покажите кнопки в заголовке или под редактором. Они включают и выключают виртуальный микрофон и VBAN для речи и саундпада. По умолчанию кнопки скрыты. <a href="https://github.com/ttsbard/TTSBard/blob/master/docs/ru/user/audio-outputs.md">Настройка кнопок и локальных горячих клавиш</a>.</li>
           <li><a href="https://github.com/ttsbard/TTSBard/blob/master/docs/ru/user/guide.md#общение-через-ttsbard-во-время-игры-и-работы">Настройте быстрый ввод для игры или работы</a>.</li>
           <li><strong>OCR.</strong> Скачайте модель в <strong>Настройки → Модели</strong> и включите OCR в его панели, чтобы захватывать текст с экрана.</li>
           <li><strong>Горячие клавиши.</strong> Настройте сочетания в одноимённой панели или назначьте действие на одну клавишу в <strong>Перехвате клавиш</strong>.</li>

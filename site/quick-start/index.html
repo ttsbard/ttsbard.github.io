@@ -39,6 +39,7 @@
         <h2 id="install">1. Install TTSBard</h2>
         <p>Open the latest release, download the Windows x64 installer from <strong>Assets</strong> (the file ending in <code>_x64-setup.exe</code>), run it, and open TTSBard.</p>
         <div class="actions"><a class="button primary" href="https://github.com/ttsbard/TTSBard/releases/latest">Download for Windows</a></div>
+        <p>After installation, check for new versions in <strong>Settings → General → Updates</strong>. If TTSBard was installed using this installer and a signed update is available for the release, you can install it from the app. Startup checks and checks while the app is running are configured separately.</p>
       </section>
       <section class="section section-copy" aria-labelledby="audio">
         <h2 id="audio">2. Choose and test your audio output</h2>
@@ -48,6 +49,11 @@
           <summary>Send speech to Discord, OBS or a game</summary>
           <p>If you don’t have a virtual cable, download <a href="https://vb-audio.com/Cable/">VB-CABLE from VB-Audio</a>, extract the archive, run the installer as administrator, and restart Windows.</p>
           <p>Under <strong>Audio → Devices → Virtual microphone</strong>, enable the output and select <strong>CABLE Input</strong>. In the receiving app, choose <strong>CABLE Output</strong> as its microphone. Click ▶ next to the virtual microphone in TTSBard and check that the receiving app’s meter responds.</p>
+        </details>
+        <details>
+          <summary>Speech and soundpad clips on another PC over VBAN</summary>
+          <p>Run VBAN Receptor or Voicemeeter on the receiving PC. In TTSBard, open <strong>Audio → VBAN</strong>, enter the receiving PC’s IP address, and use the same UDP port and stream name on both sides. Click <strong>Test</strong> and configure the receiver for that stream. Once you hear the audio, save the settings and enable VBAN output.</p>
+          <p>VBAN sends speech and soundpad clips over your local network. Use it alongside local outputs or on its own. <a href="https://github.com/ttsbard/TTSBard/blob/master/docs/en/user/vban.md">Step-by-step receiver setup and routing to OBS/Discord</a>.</p>
         </details>
       </section>
       <section class="section section-copy" aria-labelledby="voice">
@@ -75,6 +81,7 @@
       <section class="section section-copy" aria-labelledby="next">
         <h2 id="next">More ways to use TTSBard</h2>
         <ul>
+          <li><strong>Audio output controls.</strong> Under <strong>Settings → General → Audio output status</strong>, show the controls in the title bar or below the editor. They turn the virtual microphone and VBAN on or off for speech and soundpad clips. The controls are hidden by default. <a href="https://github.com/ttsbard/TTSBard/blob/master/docs/en/user/audio-outputs.md">Set up controls and local shortcuts</a>.</li>
           <li><a href="https://github.com/ttsbard/TTSBard/blob/master/docs/en/user/guide.md#communicate-through-ttsbard-while-gaming-or-working">Set up the quick editor for gaming or work</a>.</li>
           <li><strong>OCR.</strong> Download a model in <strong>Settings → Models</strong>, then enable OCR in its panel to capture text from the screen.</li>
           <li><strong>Hotkeys.</strong> Change shortcuts in <strong>Hotkeys</strong> or assign an action to a single key in <strong>Key interception</strong>.</li>
